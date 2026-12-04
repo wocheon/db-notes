@@ -1,0 +1,12 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Logs and local outputs
+*.log
+*.dmp
+*.out
+
+# Local secrets
+.env
